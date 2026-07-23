@@ -1,0 +1,8 @@
+chromadb
+tqdm
+sentence-transformers
+transformers
+torch
+numpy
+huggingface_hub
+pymupdf4llm
